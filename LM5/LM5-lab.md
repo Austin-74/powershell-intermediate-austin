@@ -19,7 +19,7 @@ b.	Fields modified= 3 phone title department (added the missing 1 in pking usern
 c.	Commands used= set-aduser import-CSV
 
 task 6
-a.	Script purpose
-b.	Commands included
-c.	Potential future improvements
+a.	Script purpose= import csv file to create and add user accounts to groups
+b.	Commands included= import-csv new-aduser get-aduser -add-adgroupmember
+c.	Potential future improvements= updating existing accounts and improve the variations it can work through if it encounters any errors 
 

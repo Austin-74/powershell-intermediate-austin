@@ -16,7 +16,7 @@ c.	Commands used= Add-ADGroupMember Get-ADuser
 task 4
 a.	Number of users updated= 10
 b.	Fields modified= 3 phone title department (added the missing 1 in pking username in CSV file)
-c.	Commands used= set-aduser
+c.	Commands used= set-aduser import-CSV
 
 task 6
 a.	Script purpose

@@ -9,9 +9,9 @@ b.	Commands used=import-csv new-aduser
 c.	Any errors encountered= double quotes in the csv file 
 
 task 3
-a.	Groups used
-b.	Number of users assigned
-c.	Commands used
+a.	Groups used = 6
+b.	Number of users assigned= 15
+c.	Commands used= Add-ADGroupMember Get-ADuser 
 
 task 4
 a.	Number of users updated

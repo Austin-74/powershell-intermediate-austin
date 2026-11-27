@@ -19,9 +19,9 @@ ii. Event Level=3
 iii. Brief description= the WinRM service is not listening
 
 task 4
-a. Number of tasks found (if any)
-b. Three task names
-c. Task states
+a. Number of tasks found (if any)=203
+b. Three task names= device-sync recovery-Check CacheTask
+c. Task states= running disabled ready
 
 task 6
 a. Script purpose

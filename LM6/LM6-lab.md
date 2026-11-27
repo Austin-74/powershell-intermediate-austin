@@ -1,6 +1,6 @@
 task 1
 a. Total services= 235
-b. Total running services
+b. Total running services=95
 c. Total stopped services
 d. Example service names
 

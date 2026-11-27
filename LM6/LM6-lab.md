@@ -1,0 +1,29 @@
+task 1
+a. Total services
+b. Total running services
+c. Total stopped services
+d. Example service names
+
+task 2
+a. Top CPU-consuming process
+b. Top memory-consuming process
+
+task 3
+a. One Error event
+i. Event ID
+ii. Event Level
+iii. Brief description
+b. One Warning event
+i. Event ID
+ii. Event Level
+iii. Brief description
+
+task 4
+a. Number of tasks found (if any)
+b. Three task names
+c. Task states
+
+task 6
+a. Script purpose
+b. Commands included
+c. Potential future improvements

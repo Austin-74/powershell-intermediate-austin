@@ -10,13 +10,13 @@ b. Top memory-consuming process= code WS(M) 492.54
 
 task 3
 a. One Error event
-i. Event ID= 7036
-ii. Event Level= information
-iii. Brief description= 
+i. Event ID= 51
+ii. Event Level= 2
+iii. Brief description= failed NetVsc association 
 b. One Warning event
-i. Event ID
-ii. Event Level
-iii. Brief description
+i. Event ID= 10149
+ii. Event Level=3
+iii. Brief description= the WinRM service is not listening
 
 task 4
 a. Number of tasks found (if any)

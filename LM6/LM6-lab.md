@@ -1,8 +1,8 @@
 task 1
 a. Total services= 235
 b. Total running services=95
-c. Total stopped services
-d. Example service names
+c. Total stopped services=141
+d. Example service names= power, eventlog , eventsystem , dnscache 
 
 task 2
 a. Top CPU-consuming process

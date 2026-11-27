@@ -10,9 +10,9 @@ b. Top memory-consuming process= code WS(M) 492.54
 
 task 3
 a. One Error event
-i. Event ID
-ii. Event Level
-iii. Brief description
+i. Event ID= 7036
+ii. Event Level= information
+iii. Brief description= 
 b. One Warning event
 i. Event ID
 ii. Event Level

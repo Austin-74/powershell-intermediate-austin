@@ -1,10 +1,11 @@
 a. Services
-. Summarize service findings.
+    . listed all the running/stopped services.
 b. Process
-. Summarize process findings.
+. . code powershell msmpeng,system..
 c. Event Logs
-. Summarize notable events.
+  . 1040,51,10149
 d. Scheduled Tasks
-. Summarize task inventory findings.
+   . listed all available tasks.
 e. Recommendations
-. List at least two recommendations based on your investigation.
+. two recommendations based on your investigation.
+stop any unneeded services/processes and remove the irrelevant scheduled tasks  

@@ -24,6 +24,6 @@ b. Three task names= device-sync recovery-Check CacheTask
 c. Task states= running disabled ready
 
 task 6
-a. Script purpose
-b. Commands included
-c. Potential future improvements
+a. Script purpose= checks processes, events, services running/stopped
+b. Commands included= get-service get-process get-winevent
+c. Potential future improvements= if you can enter a number from the top processes and stop it, or starting a service the same way.

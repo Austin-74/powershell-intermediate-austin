@@ -14,19 +14,19 @@ Chapter 14 - Using WMI and CIM
 
 ### Operating System
 
-Computer Name:
+Computer Name:LAPTOP-DMB7D2DD
 
-Operating System:
+Operating System:Windows 11
 
 ### Processor Information
 
-Processor Name:
+Processor Name: Intel(R) Pentium(R) Silver N5000 CPU @ 1.10GHz 
 
-Logical Processors:
+Logical Processors:4
 
 ### Memory Information
 
-Installed Memory (GB):
+Installed Memory (GB):4 GB RAM
 
 ## Reflection
 

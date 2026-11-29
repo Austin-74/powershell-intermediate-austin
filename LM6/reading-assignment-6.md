@@ -8,7 +8,7 @@ Chapter 14 - Using WMI and CIM
 
 1.CIM commands are used for windows management
 2.WMI cmdlets aren't compatible in PowerShell, so you have to use CIM commands 
-3.it allows you to manage and retrieve information and settings from the system remotely 
+3.it allows you to manage and retrieve information and settings from the system and can be used remotely 
 
 ## System Information
 

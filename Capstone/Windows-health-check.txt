@@ -1,0 +1,577 @@
+Windows report
+Computer: DC01
+Date: 12/12/2026
+Services
+
+Name                                     State   StartMode
+----                                     -----   ---------
+ADWS                                     Running Auto     
+ALG                                      Stopped Manual   
+AppIDSvc                                 Stopped Manual   
+Appinfo                                  Running Manual   
+AppMgmt                                  Stopped Manual   
+AppReadiness                             Stopped Manual   
+AppVClient                               Stopped Disabled 
+AppXSvc                                  Stopped Auto     
+AudioEndpointBuilder                     Running Auto     
+Audiosrv                                 Running Auto     
+AxInstSV                                 Stopped Manual   
+BDESVC                                   Stopped Manual   
+BFE                                      Running Auto     
+BITS                                     Stopped Manual   
+BrokerInfrastructure                     Running Auto     
+BTAGService                              Stopped Manual   
+BthAvctpSvc                              Stopped Manual   
+bthserv                                  Stopped Manual   
+camsvc                                   Running Auto     
+CDPSvc                                   Running Auto     
+CertPropSvc                              Running Manual   
+ClipSVC                                  Stopped Manual   
+COMSysApp                                Stopped Manual   
+CoreMessagingRegistrar                   Running Auto     
+CryptSvc                                 Running Auto     
+CscService                               Stopped Disabled 
+DcomLaunch                               Running Auto     
+dcsvc                                    Stopped Manual   
+defragsvc                                Stopped Manual   
+DeviceAssociationService                 Stopped Manual   
+DeviceInstall                            Stopped Manual   
+DevQueryBroker                           Stopped Manual   
+Dfs                                      Running Auto     
+DFSR                                     Running Auto     
+Dhcp                                     Running Auto     
+DiagTrack                                Running Auto     
+DispBrokerDesktopSvc                     Running Auto     
+DisplayEnhancementService                Stopped Manual   
+DmEnrollmentSvc                          Stopped Manual   
+dmwappushservice                         Stopped Manual   
+DNS                                      Running Auto     
+Dnscache                                 Running Auto     
+DoSvc                                    Running Manual   
+dot3svc                                  Stopped Manual   
+DPS                                      Running Auto     
+DsmSvc                                   Stopped Manual   
+DsRoleSvc                                Stopped Manual   
+DsSvc                                    Stopped Manual   
+EapHost                                  Stopped Manual   
+edgeupdate                               Stopped Auto     
+edgeupdatem                              Stopped Manual   
+EFS                                      Stopped Manual   
+embeddedmode                             Stopped Manual   
+EntAppSvc                                Stopped Manual   
+EventLog                                 Running Auto     
+EventSystem                              Running Auto     
+fdPHost                                  Stopped Manual   
+FDResPub                                 Stopped Manual   
+FontCache                                Running Auto     
+FrameServer                              Stopped Manual   
+FrameServerMonitor                       Stopped Manual   
+GameInputSvc                             Stopped Manual   
+gpsvc                                    Running Auto     
+GraphicsPerfSvc                          Stopped Manual   
+hidserv                                  Stopped Manual   
+hpatchmon                                Stopped Manual   
+HvHost                                   Stopped Manual   
+IKEEXT                                   Stopped Manual   
+InstallService                           Running Manual   
+InventorySvc                             Stopped Auto     
+iphlpsvc                                 Running Auto     
+IsmServ                                  Running Auto     
+Kdc                                      Running Auto     
+KdsSvc                                   Stopped Manual   
+KeyIso                                   Running Manual   
+KPSSVC                                   Stopped Manual   
+KtmRm                                    Stopped Manual   
+LanmanServer                             Running Auto     
+LanmanWorkstation                        Running Auto     
+lfsvc                                    Running Manual   
+LicenseManager                           Running Manual   
+lltdsvc                                  Stopped Manual   
+lmhosts                                  Running Manual   
+LocalKdc                                 Stopped Manual   
+LSM                                      Running Auto     
+LxpSvc                                   Stopped Manual   
+MapsBroker                               Stopped Disabled 
+McpManagementService                     Stopped Manual   
+MDCoreSvc                                Running Auto     
+MicrosoftEdgeElevationService            Stopped Manual   
+mpssvc                                   Running Auto     
+MSDTC                                    Running Auto     
+MSiSCSI                                  Stopped Manual   
+msiserver                                Stopped Manual   
+NaturalAuthentication                    Stopped Manual   
+NcaSvc                                   Stopped Manual   
+NcbService                               Running Manual   
+Netlogon                                 Running Auto     
+Netman                                   Stopped Manual   
+netprofm                                 Running Manual   
+NetSetupSvc                              Stopped Manual   
+NetTcpPortSharing                        Stopped Disabled 
+NgcCtnrSvc                               Stopped Manual   
+NgcSvc                                   Stopped Manual   
+NlaSvc                                   Stopped Manual   
+nsi                                      Running Auto     
+NTDS                                     Running Auto     
+NtFrs                                    Stopped Disabled 
+PcaSvc                                   Running Auto     
+PerfHost                                 Stopped Manual   
+pla                                      Running Manual   
+PlugPlay                                 Running Manual   
+PolicyAgent                              Stopped Manual   
+Power                                    Running Auto     
+PrintDeviceConfigurationService          Stopped Manual   
+PrintNotify                              Stopped Manual   
+PrintScanBrokerService                   Stopped Manual   
+ProfSvc                                  Running Auto     
+PushToInstall                            Stopped Manual   
+QWAVE                                    Stopped Manual   
+RasAuto                                  Stopped Manual   
+RasMan                                   Stopped Manual   
+RdAgent                                  Running Auto     
+refsdedupsvc                             Stopped Manual   
+RemoteAccess                             Stopped Disabled 
+RemoteRegistry                           Stopped Auto     
+RmSvc                                    Running Manual   
+RpcEptMapper                             Running Auto     
+RpcLocator                               Stopped Manual   
+RpcSs                                    Running Auto     
+RSoPProv                                 Stopped Manual   
+sacsvr                                   Running Manual   
+SamSs                                    Running Auto     
+SCardSvr                                 Stopped Manual   
+ScDeviceEnum                             Running Manual   
+Schedule                                 Running Auto     
+SCPolicySvc                              Stopped Manual   
+seclogon                                 Stopped Manual   
+SecurityHealthService                    Running Manual   
+SEMgrSvc                                 Stopped Manual   
+SENS                                     Running Auto     
+Sense                                    Stopped Manual   
+SensorDataService                        Stopped Manual   
+SensorService                            Stopped Manual   
+SensrSvc                                 Stopped Manual   
+SessionEnv                               Running Manual   
+SharedAccess                             Stopped Manual   
+ShellHWDetection                         Running Auto     
+shpamsvc                                 Stopped Disabled 
+smphost                                  Stopped Manual   
+SNMPTrap                                 Stopped Manual   
+Spooler                                  Running Auto     
+sppsvc                                   Stopped Auto     
+SSDPSRV                                  Stopped Disabled 
+ssh-agent                                Stopped Disabled 
+sshd                                     Running Auto     
+SstpSvc                                  Stopped Manual   
+StateRepository                          Running Auto     
+StiSvc                                   Stopped Manual   
+StorSvc                                  Running Auto     
+svsvc                                    Stopped Manual   
+swprv                                    Stopped Manual   
+SysMain                                  Running Auto     
+SystemEventsBroker                       Running Auto     
+tapisrv                                  Stopped Manual   
+TermService                              Running Manual   
+TextInputManagementService               Running Auto     
+Themes                                   Running Auto     
+TieringEngineService                     Stopped Manual   
+TimeBrokerSvc                            Running Manual   
+TokenBroker                              Running Manual   
+TrkWks                                   Stopped Manual   
+TrustedInstaller                         Stopped Manual   
+tzautoupdate                             Stopped Disabled 
+UALSVC                                   Running Auto     
+UevAgentService                          Stopped Disabled 
+UmRdpService                             Running Manual   
+upnphost                                 Stopped Disabled 
+UserManager                              Running Auto     
+UsoSvc                                   Running Auto     
+VaultSvc                                 Running Manual   
+vds                                      Running Manual   
+vmicguestinterface                       Stopped Manual   
+vmicheartbeat                            Running Manual   
+vmickvpexchange                          Running Manual   
+vmicrdv                                  Stopped Manual   
+vmicshutdown                             Running Manual   
+vmictimesync                             Running Manual   
+vmicvmsession                            Stopped Manual   
+vmicvss                                  Stopped Manual   
+VSS                                      Stopped Manual   
+W32Time                                  Running Auto     
+WaaSMedicSvc                             Stopped Manual   
+WalletService                            Stopped Manual   
+WarpJITSvc                               Stopped Manual   
+WbioSrvc                                 Stopped Manual   
+Wcmsvc                                   Running Auto     
+wcncsvc                                  Stopped Manual   
+WdiServiceHost                           Stopped Manual   
+WdiSystemHost                            Stopped Manual   
+WdNisSvc                                 Running Manual   
+Wecsvc                                   Stopped Manual   
+WEPHOSTSVC                               Stopped Manual   
+wercplsupport                            Stopped Manual   
+WerSvc                                   Stopped Manual   
+WFDSConMgrSvc                            Stopped Manual   
+WiaRpc                                   Stopped Manual   
+WinDefend                                Running Auto     
+WindowsAzureGuestAgent                   Running Auto     
+WinHttpAutoProxySvc                      Running Manual   
+Winmgmt                                  Running Auto     
+WinRM                                    Running Auto     
+wisvc                                    Stopped Manual   
+WlanSvc                                  Stopped Manual   
+wlidsvc                                  Stopped Manual   
+WManSvc                                  Stopped Manual   
+wmiApSrv                                 Stopped Manual   
+WMPNetworkSvc                            Stopped Manual   
+workfolderssvc                           Stopped Manual   
+WPDBusEnum                               Stopped Manual   
+WpnService                               Running Auto     
+WSAIFabricSvc                            Running Auto     
+WSearch                                  Stopped Disabled 
+wuauserv                                 Stopped Manual   
+XblAuthManager                           Stopped Manual   
+ZTHELPER                                 Stopped Manual   
+BluetoothUserService_a9eba               Stopped Manual   
+CaptureService_a9eba                     Stopped Manual   
+cbdhsvc_a9eba                            Running Auto     
+CDPUserSvc_a9eba                         Running Auto     
+CloudBackupRestoreSvc_a9eba              Stopped Manual   
+ConsentUxUserSvc_a9eba                   Stopped Manual   
+CredentialEnrollmentManagerUserSvc_a9eba Stopped Manual   
+DeviceAssociationBrokerSvc_a9eba         Stopped Manual   
+DevicePickerUserSvc_a9eba                Stopped Manual   
+DevicesFlowUserSvc_a9eba                 Stopped Manual   
+NPSMSvc_a9eba                            Stopped Manual   
+OneSyncSvc_a9eba                         Running Auto     
+P9RdrService_a9eba                       Stopped Manual   
+PimIndexMaintenanceSvc_a9eba             Stopped Manual   
+PrintWorkflowUserSvc_a9eba               Stopped Manual   
+UdkUserSvc_a9eba                         Running Manual   
+UnistoreSvc_a9eba                        Stopped Manual   
+UserDataSvc_a9eba                        Stopped Manual   
+WpnUserService_a9eba                     Running Auto     
+
+
+
+Processes by CPU time
+
+Name        Id CPU Time (s)
+----        -- ------------
+svchost   1312       2587.6
+explorer  5992        457.4
+Code      9836        365.9
+Code     10144        175.9
+MsMpEng   3536        111.2
+
+
+
+tasks ready
+
+TaskName                                                               State LastRunTime NextRunTime
+--------                                                               ----- ----------- -----------
+MicrosoftEdgeUpdateTaskMachineUA{B390A13B-CD1F-439D-9B7C-1F9D570EA5E5} Ready                        
+.NET Framework NGEN v4.0.30319                                         Ready                        
+.NET Framework NGEN v4.0.30319 64                                      Ready                        
+RecoverabilityToastTask                                                Ready                        
+AD RMS Rights Policy Template Management (Manual)                      Ready                        
+EDP Policy Manager                                                     Ready                        
+MareBackup                                                             Ready                        
+Microsoft Compatibility Appraiser Exp                                  Ready                        
+PcaPatchDbTask                                                         Ready                        
+SdbinstMergeDbTask                                                     Ready                        
+StartupAppTask                                                         Ready                        
+appuriverifierdaily                                                    Ready                        
+appuriverifierinstall                                                  Ready                        
+CleanupTemporaryState                                                  Ready                        
+DsSvcCleanup                                                           Ready                        
+Proxy                                                                  Ready                        
+BitLocker Encrypt All Drives                                           Ready                        
+BitLocker MDM policy Refresh                                           Ready                        
+UninstallDeviceTask                                                    Ready                        
+BgTaskRegistrationMaintenanceTask                                      Ready                        
+maintenancetasks                                                       Ready                        
+AikCertEnrollTask                                                      Ready                        
+CryptoPolicyTask                                                       Ready                        
+KeyPreGenTask                                                          Ready                        
+SystemTask                                                             Ready                        
+UserTask                                                               Ready                        
+UserTask-Roam                                                          Ready                        
+ProactiveScan                                                          Ready                        
+SyspartRepair                                                          Ready                        
+CreateObjectTask                                                       Ready                        
+Backup                                                                 Ready                        
+Restore                                                                Ready                        
+Consolidator                                                           Ready                        
+UsbCeip                                                                Ready                        
+Data Integrity Check And Scan                                          Ready                        
+Data Integrity Scan                                                    Ready                        
+Data Integrity Scan for Crash Recovery                                 Ready                        
+ScheduledDefrag                                                        Ready                        
+Device                                                                 Ready                        
+Device User                                                            Ready                        
+Metadata Refresh                                                       Ready                        
+HandleCommand                                                          Ready                        
+HandleWnsCommand                                                       Ready                        
+IntegrityCheck                                                         Ready                        
+LocateCommandUserSession                                               Ready                        
+RegisterDeviceAccountChange                                            Ready                        
+RegisterDevicePolicyChange                                             Ready                        
+RegisterDeviceProtectionStateChanged                                   Ready                        
+RegisterDeviceSettingChange                                            Ready                        
+RegisterUserDevice                                                     Ready                        
+Scheduled                                                              Ready                        
+UnexpectedCodepath                                                     Ready                        
+DirectXDatabaseUpdater                                                 Ready                        
+DXGIAdapterCache                                                       Ready                        
+SilentCleanup                                                          Ready                        
+Microsoft-Windows-DiskDiagnosticDataCollector                          Ready                        
+Diagnostics                                                            Ready                        
+StorageSense                                                           Ready                        
+EDP App Launch Task                                                    Ready                        
+EDP Auth Task                                                          Ready                        
+EDP Inaccessible Credentials Task                                      Ready                        
+StorageCardEncryption Task                                             Ready                        
+ExploitGuard MDM policy Refresh                                        Ready                        
+GovernedFeatureUsageProcessing                                         Ready                        
+ReconcileConfigs                                                       Ready                        
+ReconcileFeatures                                                      Ready                        
+UsageDataFlushing                                                      Ready                        
+UsageDataReceiver                                                      Ready                        
+UsageDataReporting                                                     Ready                        
+RefreshCache                                                           Ready                        
+Monitoring                                                             Ready                        
+InputSettingsRestoreDataAvailable                                      Ready                        
+LocalUserSyncDataAvailable                                             Ready                        
+MouseSyncDataAvailable                                                 Ready                        
+PenSyncDataAvailable                                                   Ready                        
+RemoteMouseSyncDataAvailable                                           Ready                        
+RemotePenSyncDataAvailable                                             Ready                        
+RemoteTouchpadSyncDataAvailable                                        Ready                        
+syncpensettings                                                        Ready                        
+TouchpadSyncDataAvailable                                              Ready                        
+RestoreDevice                                                          Ready                        
+ScanForUpdates                                                         Ready                        
+ScanForUpdatesAsUser                                                   Ready                        
+SmartRetry                                                             Ready                        
+Synchronize Language Settings                                          Ready                        
+La57Cleanup                                                            Ready                        
+Installation                                                           Ready                        
+ReconcileLanguageResources                                             Ready                        
+TempSignedLicenseExchange                                              Ready                        
+WindowsActionDialog                                                    Ready                        
+WinSAT                                                                 Ready                        
+Cellular                                                               Ready                        
+Logon                                                                  Ready                        
+LPRemove                                                               Ready                        
+NcsiIdentifyUserProxies                                                Ready                        
+PCR Prediction Framework Firmware Update Task                          Ready                        
+Secure-Boot-Update                                                     Ready                        
+Sqm-Tasks                                                              Ready                        
+Device Install Group Policy                                            Ready                        
+Device Install Reboot Required                                         Ready                        
+Sysprep Generalize Drivers                                             Ready                        
+AnalyzeSystem                                                          Ready                        
+PrinterCleanupTask                                                     Ready                        
+LoginCheck                                                             Ready                        
+Registration                                                           Ready                        
+MobilityManager                                                        Ready                        
+VerifyWinRE                                                            Ready                        
+Initialization                                                         Ready                        
+RegIdleBackup                                                          Ready                        
+CleanupOldPerfLogs                                                     Ready                        
+ServerManager                                                          Ready                        
+StartComponentCleanup                                                  Ready                        
+CreateObjectTask                                                       Ready                        
+IndexerAutomaticMaintenance                                            Ready                        
+UpdateUserPictureTask                                                  Ready                        
+UpdateUserPictureTaskContained                                         Ready                        
+Configuration                                                          Ready                        
+SvcRestartTask                                                         Ready                        
+SpaceAgentTask                                                         Ready                        
+SpaceManagerTask                                                       Ready                        
+SpeechModelDownloadTask                                                Ready                        
+MaintenanceTasks                                                       Ready                        
+Storage Tiers Management Initialization                                Ready                        
+Interactive                                                            Ready                        
+MsCtfMonitor                                                           Ready                        
+ForceSynchronizeTime                                                   Ready                        
+SynchronizeTime                                                        Ready                        
+SynchronizeTimeZone                                                    Ready                        
+Tpm-HASCertRetr                                                        Ready                        
+Tpm-Maintenance                                                        Ready                        
+Tpm-PreAttestationHealthCheck                                          Ready                        
+Report policies                                                        Ready                        
+Schedule Scan                                                          Ready                        
+Schedule Scan Static Task                                              Ready                        
+Schedule Wake To Work                                                  Ready                        
+Schedule Work                                                          Ready                        
+USO_UxBroker                                                           Ready                        
+UUS Failover Task                                                      Ready                        
+UPnPHostConfig                                                         Ready                        
+ResolutionHost                                                         Ready                        
+Windows Defender Cache Maintenance                                     Ready                        
+Windows Defender Cleanup                                               Ready                        
+Windows Defender Scheduled Scan                                        Ready                        
+Windows Defender Verification                                          Ready                        
+QueueReporting                                                         Ready                        
+BfeOnServiceStartTypeChange                                            Ready                        
+UpdateLibrary                                                          Ready                        
+InitialConfiguration                                                   Ready                        
+Calibration Loader                                                     Ready                        
+Refresh Group Policy Cache                                             Ready                        
+Scheduled Start                                                        Ready                        
+MoProfileManagement                                                    Ready                        
+Work Folders Logon Synchronization                                     Ready                        
+Work Folders Maintenance Work                                          Ready                        
+Automatic-Device-Join                                                  Ready                        
+OobeDiscovery                                                          Ready                        
+
+
+
+Newest Log Errors
+
+TimeCreated             Id ProviderName                          Message                                       
+-----------             -- ------------                          -------                                       
+12/12/2026 3:30:28 PM   20 Microsoft-Windows-WindowsUpdateClient Installation Failure: Windows failed to       
+                                                                 install the following update with error       
+                                                                 0x80240017: Security Intelligence Update for  
+                                                                 Microsoft Defender Antivirus - KB2267602      
+                                                                 (Version 1.465.53.0) - Current Channel        
+                                                                 (Broad).                                      
+12/12/2026 3:24:49 PM   51 Microsoft-Windows-Hyper-V-Netvsc      Failed NetVsc VF association with             
+                                                                 VfSerialNumber (0) FailureReason (Unknown.)   
+                                                                 Status (The object was not found.)            
+12/12/2026 3:24:49 PM   51 Microsoft-Windows-Hyper-V-Netvsc      Failed NetVsc VF association with             
+                                                                 VfSerialNumber (0) FailureReason (Unknown.)   
+                                                                 Status (The object was not found.)            
+12/12/2026 6:01:03 AM 7034 Service Control Manager               The OpenSSH SSH Server service terminated     
+                                                                 unexpectedly.  It has done this 1 time(s).    
+12/12/2026 3:48:43 AM   20 Microsoft-Windows-WindowsUpdateClient Installation Failure: Windows failed to       
+                                                                 install the following update with error       
+                                                                 0x8024200B: Security Intelligence Update for  
+                                                                 Microsoft Defender Antivirus - KB2267602      
+                                                                 (Version 1.465.53.0) - Current Channel        
+                                                                 (Broad).                                      
+
+
+
+Newest Log Warnings
+
+TimeCreated              Id ProviderName                     Message                                           
+-----------              -- ------------                     -------                                           
+12/12/2026 3:30:16 PM  5781 NETLOGON                         Dynamic registration or deletion of one or more   
+                                                             DNS records associated with DNS domain            
+                                                             'ForestDnsZones.nwtc.local.' failed.  These       
+                                                             records are used by other computers to locate     
+                                                             this server as a domain controller (if the        
+                                                             specified domain is an Active Directory domain)   
+                                                             or as an LDAP server (if the specified domain is  
+                                                             an application partition).                        
+                                                                                                               
+                                                             Possible causes of failure include:               
+                                                             - TCP/IP properties of the network connections of 
+                                                             this computer contain wrong IP address(es) of the 
+                                                             preferred and alternate DNS servers               
+                                                             - Specified preferred and alternate DNS servers   
+                                                             are not running                                   
+                                                             - DNS server(s) primary for the records to be     
+                                                             registered is not running                         
+                                                             - Preferred or alternate DNS servers are          
+                                                             configured with wrong root hints                  
+                                                             - Parent DNS zone contains incorrect delegation   
+                                                             to the child zone authoritative for the DNS       
+                                                             records that failed registration                  
+                                                                                                               
+                                                             USER ACTION                                       
+                                                             Fix possible misconfiguration(s) specified above  
+                                                             and initiate registration or deletion of the DNS  
+                                                             records by running 'nltest.exe /dsregdns' from    
+                                                             the command prompt on the domain controller or by 
+                                                             restarting Net Logon service on the domain        
+                                                             controller.                                       
+12/12/2026 3:30:16 PM  5781 NETLOGON                         Dynamic registration or deletion of one or more   
+                                                             DNS records associated with DNS domain            
+                                                             'DomainDnsZones.nwtc.local.' failed.  These       
+                                                             records are used by other computers to locate     
+                                                             this server as a domain controller (if the        
+                                                             specified domain is an Active Directory domain)   
+                                                             or as an LDAP server (if the specified domain is  
+                                                             an application partition).                        
+                                                                                                               
+                                                             Possible causes of failure include:               
+                                                             - TCP/IP properties of the network connections of 
+                                                             this computer contain wrong IP address(es) of the 
+                                                             preferred and alternate DNS servers               
+                                                             - Specified preferred and alternate DNS servers   
+                                                             are not running                                   
+                                                             - DNS server(s) primary for the records to be     
+                                                             registered is not running                         
+                                                             - Preferred or alternate DNS servers are          
+                                                             configured with wrong root hints                  
+                                                             - Parent DNS zone contains incorrect delegation   
+                                                             to the child zone authoritative for the DNS       
+                                                             records that failed registration                  
+                                                                                                               
+                                                             USER ACTION                                       
+                                                             Fix possible misconfiguration(s) specified above  
+                                                             and initiate registration or deletion of the DNS  
+                                                             records by running 'nltest.exe /dsregdns' from    
+                                                             the command prompt on the domain controller or by 
+                                                             restarting Net Logon service on the domain        
+                                                             controller.                                       
+12/12/2026 3:30:15 PM  5781 NETLOGON                         Dynamic registration or deletion of one or more   
+                                                             DNS records associated with DNS domain            
+                                                             'nwtc.local.' failed.  These records are used by  
+                                                             other computers to locate this server as a domain 
+                                                             controller (if the specified domain is an Active  
+                                                             Directory domain) or as an LDAP server (if the    
+                                                             specified domain is an application partition).    
+                                                                                                               
+                                                             Possible causes of failure include:               
+                                                             - TCP/IP properties of the network connections of 
+                                                             this computer contain wrong IP address(es) of the 
+                                                             preferred and alternate DNS servers               
+                                                             - Specified preferred and alternate DNS servers   
+                                                             are not running                                   
+                                                             - DNS server(s) primary for the records to be     
+                                                             registered is not running                         
+                                                             - Preferred or alternate DNS servers are          
+                                                             configured with wrong root hints                  
+                                                             - Parent DNS zone contains incorrect delegation   
+                                                             to the child zone authoritative for the DNS       
+                                                             records that failed registration                  
+                                                                                                               
+                                                             USER ACTION                                       
+                                                             Fix possible misconfiguration(s) specified above  
+                                                             and initiate registration or deletion of the DNS  
+                                                             records by running 'nltest.exe /dsregdns' from    
+                                                             the command prompt on the domain controller or by 
+                                                             restarting Net Logon service on the domain        
+                                                             controller.                                       
+12/12/2026 3:27:45 PM 10016 Microsoft-Windows-DistributedCOM The application-specific permission settings do   
+                                                             not grant Local Activation permission for the COM 
+                                                             Server application with CLSID                     
+                                                             {9EA82395-E31B-41CA-8DF7-EC1CEE7194DF}            
+                                                              and APPID                                        
+                                                             {2ED83BAA-B2FD-43B1-99BF-E6149C622692}            
+                                                              to the user NT AUTHORITY\NETWORK SERVICE SID     
+                                                             (S-1-5-20) from address LocalHost (Using LRPC)    
+                                                             running in the application container Unavailable  
+                                                             SID (Unavailable). This security permission can   
+                                                             be modified using the Component Services          
+                                                             administrative tool.                              
+12/12/2026 3:26:00 PM 10016 Microsoft-Windows-DistributedCOM The application-specific permission settings do   
+                                                             not grant Local Activation permission for the COM 
+                                                             Server application with CLSID                     
+                                                             {9EA82395-E31B-41CA-8DF7-EC1CEE7194DF}            
+                                                              and APPID                                        
+                                                             {2ED83BAA-B2FD-43B1-99BF-E6149C622692}            
+                                                              to the user NT AUTHORITY\NETWORK SERVICE SID     
+                                                             (S-1-5-20) from address LocalHost (Using LRPC)    
+                                                             running in the application container Unavailable  
+                                                             SID (Unavailable). This security permission can   
+                                                             be modified using the Component Services          
+                                                             administrative tool.                              
+
+
+

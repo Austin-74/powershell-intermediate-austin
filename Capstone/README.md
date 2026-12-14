@@ -34,10 +34,27 @@ Menu option	                           Function Description
 
 • Instructions for modifying the JSON configuration
 
-
+create a copy of the original JSON file. open copied file by clicking it 
+when adding or removing information first check the headings and number of collumns
+be sure to add info in the correct column and row
 
 • Description of input files and generated reports
+ •input files
+ toolkit-config.json
+ employee-updates.csv - changes account information of users  
+ new-employees.csv - has new users to add and contains all info 
 
-
+generated reports 
+o Reports
+▪ onboarding-report.csv - imports csv/creates username,email adds user to group/department/OU      
+▪ employee-updates-report.csv - updates user profile properties, verifies and reports changes made/not made 
+▪ offboarding-report.csv  -   lists user, displays info name,group,status,date,before/after
+▪ disabled-users.csv -     lists disables accounts
+▪ incomplete-users.csv  -  lists users and shows what is missing from account info 
+▪ empty-groups.csv -       lists accounts and displays the missing inf. department,emailaddress,officephone
+▪ computer-inventory.csv   -   list of computers with Operating system 
+▪ ad-audit-summary.Json    -   
+▪ disk-report.csv          - shows available disk space free/total
+▪ windows-health-check.txt - shows current system info,services,processes,logs
 
 • Known limitations

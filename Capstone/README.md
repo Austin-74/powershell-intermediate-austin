@@ -53,8 +53,13 @@ o Reports
 ▪ incomplete-users.csv  -  lists users and shows what is missing from account info 
 ▪ empty-groups.csv -       lists accounts and displays the missing inf. department,emailaddress,officephone
 ▪ computer-inventory.csv   -   list of computers with Operating system 
-▪ ad-audit-summary.Json    -   
+▪ ad-audit-summary.Json    - amount total in Domain,MissingSecurityGroup,Users,Enabledusers,Disabledusers,Computers,Date,IncompleteUsers
 ▪ disk-report.csv          - shows available disk space free/total
 ▪ windows-health-check.txt - shows current system info,services,processes,logs
 
 • Known limitations
+use active directory ADUC
+requires the correct files 
+permissions to execute script
+sometimes creates duplicate rows of report
+

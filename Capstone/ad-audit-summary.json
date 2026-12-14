@@ -1,0 +1,10 @@
+{
+    "Domain":  "nwtc.local",
+    "MissingSecurityGroup":  42,
+    "Users":  113,
+    "Enabledusers":  105,
+    "Disabledusers":  8,
+    "Computers":  48,
+    "Date":  "2026-12-14",
+    "IncompleteUsers":  29
+}
